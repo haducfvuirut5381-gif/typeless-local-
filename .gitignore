@@ -1,0 +1,8 @@
+engine/.venv/
+engine/__pycache__/
+**/__pycache__/
+macos/.build/
+.build/
+dist/
+*.app/
+.DS_Store
