@@ -24,12 +24,14 @@ typeless-local/
 ├── scripts/
 │   └── build_app.sh        # 一键编译并打包 dist/TypelessLocal.app
 └── dist/
-    └── TypelessLocal.app   # 可直接双击运行的 macOS 应用包
+    └── TypelessLocal.app   # 本地构建生成的应用包，未纳入仓库
 ```
+
+> 注：`dist/` 和 `.venv/`、`.build/` 等构建产物均未提交到仓库。需要应用包时，请按下方“重新构建”生成本地产物，或从 GitHub Releases 下载（如有）。
 
 ## 快速使用
 
-1. **启动应用**：双击打开 `dist/TypelessLocal.app`（或在终端运行 `open dist/TypelessLocal.app`）。
+1. **启动应用**：先按“重新构建”生成本地 `dist/TypelessLocal.app`，再双击打开（或运行 `open dist/TypelessLocal.app`）。该应用包不在仓库中。
 2. **授予系统权限**（首次打开设置窗口时会引导）：
    - **麦克风**：采集本地语音。
    - **隐私与安全性 → 辅助功能（Accessibility）**：用于转写完成后自动将文字输入到当前光标处（注意：不是左侧的“语音控制”）。
